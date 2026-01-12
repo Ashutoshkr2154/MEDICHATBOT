@@ -1,0 +1,1 @@
+EURI_API_KEY = "euri-04a4a9a0bf6ac664fd2f29c3be26752c2b80eb5bb7ada1e5cd013454ec8bbc9c"
